@@ -15,7 +15,8 @@ services:
       retries: 5
 
   app:
-    image: order-rate:latest
+    image: dhl:latest
+    build: .
     depends_on:
       db:
         condition: service_healthy
